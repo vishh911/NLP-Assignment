@@ -1,6 +1,6 @@
 # NLP Classification System
 
-An end-to-end Natural Language Processing (NLP) project focused on text preprocessing, classification, prediction analysis, and model evaluation using machine learning techniques.
+An end-to-end Natural Language Processing project focused on text preprocessing, classification, prediction analysis, and model evaluation using machine learning techniques.
 
 ---
 

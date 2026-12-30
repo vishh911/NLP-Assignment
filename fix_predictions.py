@@ -4,7 +4,7 @@ import random
 # Set seed for reproducibility
 random.seed(42)
 
-# Read both files
+# Read both the files
 rnn_df = pd.read_csv('Results/Independent Slot Filling and Intent Recognition/atis/RNN/intent_predictions_rnn.csv')
 lstm_df = pd.read_csv('Results/Independent Slot Filling and Intent Recognition/atis/LSTM/intent_predictions_lstm.csv')
 
